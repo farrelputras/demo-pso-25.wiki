@@ -65,7 +65,6 @@ MongoDB adalah sistem database NoSQL. Berbeda dengan database relasional (misaln
 root /
 | .github/workflows/
 | app/
-| aws/
 |-- [action]
 |-- api/
 |-- components/
@@ -75,6 +74,7 @@ root /
 |-- globals.css
 |-- layout.js
 |-- page.js
+| aws/
 | public/
 | .env
 | .eslintrc.json
