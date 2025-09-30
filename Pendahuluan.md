@@ -61,3 +61,32 @@ MongoDB adalah sistem database NoSQL. Berbeda dengan database relasional (misaln
 8. Jalankan `npm start` untuk melihat apakah berhasil tersambung ke Mongo DB.
 
 # Code Structure
+```
+root /
+| .github/workflows/
+| app/
+| aws/
+|-- [action]
+|-- api/
+|-- components/
+|-- libs
+|-- models/
+|-- favicon.ico
+|-- globals.css
+|-- layout.js
+|-- page.js
+| public/
+| .env
+| .eslintrc.json
+| .gitignore
+| .terraform.lock.hcl
+| README.md
+| docker-compose.yml
+| jsonconfig.json
+| main.tf
+| next.config.js
+| package-lock.js
+| package.json
+
+```
+### 
