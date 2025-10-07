@@ -17,8 +17,9 @@
 * **Komunitas Besar 🌍**: Dokumentasi, tutorial, dan forum dukungan yang sangat melimpah.
 
 ### 🔧 Instalasi
-1.  Buka [link instalasi](https://nodejs.org/id/download) dan pilih installer sesuai OS Anda.
-2.  Untuk cek instalasi, buka Command Prompt dan ketik: `node -v`.
+1.  Buka [link instalasi](https://nodejs.org/id/download) dan pilih installer sesuai OS Anda. Untuk Windows dapat menggunakan file installer yang sudah disediakan Node.
+2. Ikuti instruksi instalasi hingga selesai.
+3.  Untuk cek instalasi, buka Command Prompt dan ketik: `node -v`.
 
 ---
 
@@ -43,7 +44,7 @@
 * **MongoDB via Docker**: Menjalankan MongoDB di dalam container. Lingkungan pengembangan jadi konsisten dan mudah diatur.
 
 ### 🔧 Instalasi (MongoDB Atlas)
-1.  **Registrasi** di [mongodb.com/account/register](https://account.mongodb.com/account/register).
+1.  **Registrasi** di [account.mongodb.com/account/register](https://account.mongodb.com/account/register).
 2.  **Login** ke akun Anda.
 3.  **Buat Database User Baru**:
     a. Buka `Database Access` dari panel navigasi.
