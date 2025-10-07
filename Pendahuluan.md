@@ -1,66 +1,64 @@
-# Tech Stack
+# 🚀 Tech Stack
 
-## Node.js
+## Node.js ⚡️
 
-### Apa itu Node.js?
-Node.js adalah sebuah runtime environment yang memungkinkan kita menjalankan kode JavaScript di luar browser, tepatnya di sisi server. Sebelum adanya Node.js, JavaScript umumnya hanya digunakan di browser (front‑end). Node.js dibangun di atas V8 Engine milik Google Chrome, sehingga kode JavaScript bisa dijalankan dengan sangat cepat.
+### ❓ Apa itu Node.js?
+> Node.js adalah sebuah **runtime environment** yang memungkinkan kita menjalankan kode JavaScript di luar browser, tepatnya di sisi server. Node.js dibangun di atas *V8 Engine* milik Google Chrome, sehingga kode JavaScript bisa dijalankan dengan sangat cepat.
 
-### Karakteristik utama Node.js:
-* **Event-driven**: bekerja dengan pola event (kejadian), sehingga cocok untuk aplikasi real-time.
-* **Non-blocking I/O**: ketika ada permintaan ke server (misalnya membaca file atau query database), Node.js tidak akan menunggu proses itu selesai. Ia bisa melanjutkan proses lain sambil menunggu hasil.
-* **Single-threaded**: hanya ada satu utas utama, namun mampu menangani banyak koneksi bersamaan secara efisien.
+### ✨ Karakteristik Utama
+* **Event-driven**: Bekerja dengan pola *event* (kejadian), cocok untuk aplikasi real-time.
+* **Non-blocking I/O**: Tidak perlu menunggu satu proses selesai untuk mengerjakan yang lain, sehingga sangat efisien.
+* **Single-threaded**: Menggunakan satu utas utama, namun mampu menangani banyak koneksi secara bersamaan.
 
-### Mengapa menggunakan Node.js?
-* Satu bahasa untuk front‑end dan back‑end: memudahkan pengembang karena cukup menguasai JavaScript.
-* Performa tinggi: cocok untuk aplikasi API, server web, maupun aplikasi real-time seperti chat.
-* Ekosistem luas: tersedia lebih dari 1 juta paket di NPM (Node Package Manager) yang bisa mempercepat pengembangan.
-* Komunitas besar: dokumentasi, tutorial, dan forum sangat banyak untuk pemula maupun tingkat lanjut.
+### 🤔 Mengapa menggunakan Node.js?
+* **Satu Bahasa 🧑‍💻**: Cukup kuasai JavaScript untuk front-end dan back-end.
+* **Performa Tinggi 🚀**: Ideal untuk API, server web, dan aplikasi real-time seperti chat.
+* **Ekosistem Luas 📦**: Jutaan paket di **NPM** (Node Package Manager) siap pakai untuk mempercepat pengembangan.
+* **Komunitas Besar 🌍**: Dokumentasi, tutorial, dan forum dukungan yang sangat melimpah.
 
-### Instalasi
-1. Buka [link instalasi](https://nodejs.org/id/download), pilih metode instalasi sesuai dengan OS yang digunakan. Untuk Windows dapat menggunakan installer.
-2. Untuk memastikan apakah Node.js sudah terinstall, buka Command Prompt dan ketik perintah `node -v` untuk melihat versi Node.js.
+### 🔧 Instalasi
+1.  Buka [link instalasi](https://nodejs.org/id/download) dan pilih installer sesuai OS Anda.
+2.  Untuk cek instalasi, buka Command Prompt dan ketik: `node -v`.
 
-## Mongo DB
+---
 
-### Apa itu MongoDB?
-MongoDB adalah sistem database NoSQL. Berbeda dengan database relasional (misalnya MySQL/PostgreSQL) yang menyimpan data dalam bentuk tabel, MongoDB menyimpan data dalam bentuk dokumen JSON (tepatnya BSON – Binary JSON). Hal ini membuat struktur data lebih fleksibel dan mudah beradaptasi.
+## MongoDB 💾
 
-### Karakteristik utama MongoDB:
-* **Dokumen fleksibel**: setiap record bisa punya struktur berbeda.
-* **Tidak memerlukan skema kaku**: cocok untuk aplikasi yang datanya sering berubah.
-* **Skalabilitas tinggi**: bisa diatur agar berjalan pada banyak server sekaligus.
+### ❓ Apa itu MongoDB?
+> MongoDB adalah sistem database **NoSQL**. Berbeda dengan database relasional (seperti MySQL) yang datanya berbentuk tabel, MongoDB menyimpan data dalam bentuk dokumen **JSON** (BSON), membuatnya lebih fleksibel.
 
-### Mengapa menggunakan MongoDB?
-* Mudah dipahami untuk pemula karena format data mirip JSON yang umum digunakan di JavaScript.
-* Integrasi cepat dengan aplikasi Node.js karena struktur data JSON langsung bisa dikirim/diterima.
-* Lebih fleksibel daripada database relational.
+### ✨ Karakteristik Utama
+* **Dokumen Fleksibel 📄**: Setiap record bisa punya struktur yang berbeda-beda.
+* **Tanpa Skema Kaku 🤸**: Cocok untuk data yang strukturnya sering berubah.
+* **Skalabilitas Tinggi 📈**: Mudah diatur untuk berjalan di banyak server sekaligus (*scaling out*).
 
-### Opsi Deploy MongoDB:
-* MongoDB Atlas (Cloud)Layanan resmi berbasis cloud dari MongoDB. <br>
-  &nbsp;&nbsp; → Kelebihannya: mudah dibuat, bisa diakses dari mana saja, ada free tier untuk belajar. Cocok bagi pemula karena tidak perlu repot instalasi.
-* MongoDB Community (Local/On‑prem)Versi gratis untuk dipasang di komputer masing-masing. <br>
-  &nbsp; → Kelebihannya: tidak bergantung pada internet, kontrol penuh. Cocok untuk latihan offline.
-* MongoDB via Docker. Jalankan MongoDB dalam container. <br>
-  &nbsp; → Kelebihannya: mudah dihapus dan dibuat ulang, lingkungan konsisten antar pengguna.
+### 🤔 Mengapa menggunakan MongoDB?
+* **Mudah Dipahami ✅**: Format data JSON sangat familiar bagi developer JavaScript.
+* **Integrasi Cepat 🔗**: Sangat cocok dipasangkan dengan Node.js.
+* **Lebih Fleksibel 🤸**: Tidak terikat oleh struktur tabel yang kaku.
 
-### Instalasi
-**MongoDB Atlas (Cloud)**
-1. Registrasi melalui https://account.mongodb.com/account/register
-2. [Login](https://account.mongodb.com/account/login) ke akun yang sudah dibuat.
-3. Tambahkan database user baru. <br>
-&nbsp; a) Buka halaman Database Access dari panel navigasi di bagian kiri. <br>
-&nbsp; b) Klik tombol "Add new database user" untuk menambahkan user baru. <br>
-&nbsp; c) Gunakan metode password untuk autentikasi (default). <br>
-&nbsp; d) Buat username dan password. <br>
-&nbsp; e) Tambahkan deskripsi user jika perlu. <br>
-&nbsp; f) Tambahkan built-in role "Read and write to any database". <br>
-4. Untuk menyambungkan dengan kode, pada halaman utama Atlas, klik "Connect" pada cluster yang digunakan.
-5. Pilih opsi "Drivers" atau "Mongo DB for VS Code".
-6. Ikuti instruksi yang ada dan copy connection string yang disediakan.
-7. Ganti connection string yang ada di `.env` ke connection milik pribadi, jangan lupa ganti passwordnya.
-8. Jalankan `npm start` untuk melihat apakah berhasil tersambung ke Mongo DB.
+### ☁️ Opsi Deploy
+* **MongoDB Atlas (Cloud)**: Layanan cloud resmi dari MongoDB. Mudah, bisa diakses dari mana saja, dan ada *free tier*. Sangat direkomendasikan untuk pemula.
+* **MongoDB Community (Lokal)**: Versi gratis untuk di-install di komputer sendiri. Penuh kontrol dan tidak butuh internet.
+* **MongoDB via Docker**: Menjalankan MongoDB di dalam container. Lingkungan pengembangan jadi konsisten dan mudah diatur.
 
-# Code Structure
+### 🔧 Instalasi (MongoDB Atlas)
+1.  **Registrasi** di [mongodb.com/account/register](https://account.mongodb.com/account/register).
+2.  **Login** ke akun Anda.
+3.  **Buat Database User Baru**:
+    a. Buka `Database Access` dari panel navigasi.
+    b. Klik `Add New Database User`.
+    c. Gunakan metode otentikasi *password*.
+    d. Buat *username* dan *password*.
+    e. Pilih role `Read and write to any database`.
+4.  **Dapatkan Connection String**:
+    a. Di halaman utama, klik `Connect` pada cluster Anda.
+    b. Pilih `Drivers` dan ikuti instruksi untuk menyalin *connection string*.
+5.  **Hubungkan ke Kode**:
+    a. Ganti *connection string* di file `.env` dengan milik Anda. Jangan lupa ganti `<password>` dengan password yang tadi dibuat.
+    b. Jalankan `npm start` untuk tes koneksi.
+
+# 🏗️ Code Structure
 ```
 root /
 | .github/workflows/
@@ -154,7 +152,7 @@ File untuk melakukan konfigurasi lanjutan pada Next.js.
 ### 📄 `package.json` dan `package-lock.json`
 Kedua file ini mengelola dependensi proyek. `package.json` berisi daftar paket yang dibutuhkan, sedangkan `package-lock.json` mencatat versi pasti dari setiap paket yang terinstal untuk memastikan konsistensi.
 
-# Cara Kerja Aplikasi
+# 🔄 Cara Kerja Aplikasi
 Aplikasi ini menggunakan Next.js yang merupakan framework full-stack. Artinya, kode untuk frontend (tampilan) dan backend (logika server) berada dalam satu proyek yang sama.
 
 ### Frontend (Sisi Klien) 🖥️
